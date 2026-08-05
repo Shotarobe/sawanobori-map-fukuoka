@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [130.323200, 33.476200],
+          [130.3170, 33.4720],
+          [130.3110, 33.4680],
+          [130.305863, 33.463537]
+        ]
+      },
+      "properties": {
+        "name": "金山登山道（坊主ヶ滝ルート）",
+        "area": "bouzugawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [130.305861, 33.487389],
+          [130.3000, 33.4800],
+          [130.3020, 33.4720],
+          [130.305863, 33.463537]
+        ]
+      },
+      "properties": {
+        "name": "滝川沿い登山道",
+        "area": "takigawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [130.290800, 33.493600],
+          [130.2800, 33.4900],
+          [130.2700, 33.4860],
+          [130.263889, 33.483500],
+          [130.2590, 33.4790],
+          [130.2540, 33.4740],
+          [130.249608, 33.470363]
+        ]
+      },
+      "properties": {
+        "name": "井原山登山道",
+        "area": "nogouchi"
+      }
+    }
+  ]
+}

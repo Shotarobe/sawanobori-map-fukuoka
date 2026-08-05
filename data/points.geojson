@@ -1,0 +1,165 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.306100, 33.494100] },
+      "properties": { "name": "入渓点", "name_en": "Entry Point", "type": "entry", "area": "takigawa", "rope": "none" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.306500, 33.494100] },
+      "properties": { "name": "駐車場", "name_en": "Parking", "type": "parking", "area": "takigawa", "rope": "none", "description": "水源地前バス停付近。3台駐車可能。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.306000, 33.491000] },
+      "properties": { "name": "5m滝", "name_en": "5m Waterfall", "type": "waterfall", "area": "takigawa", "height": "5m", "rope": "none", "time_from_entry": "10分" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.305861, 33.487389] },
+      "properties": { "name": "花乱の滝", "name_en": "Karan Falls", "type": "waterfall", "area": "takigawa", "height": "15m", "rope": "none", "rope_note": "巻く", "description": "修験場あり。直登は沢登りの範疇を超える。左の車道で巻く。", "time_from_entry": "20分" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.305700, 33.486800] },
+      "properties": { "name": "林道早良線交差", "name_en": "Forest Road Intersection", "type": "junction", "area": "takigawa", "description": "10台程度駐車可能。ここから入渓も多い。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.304500, 33.484500] },
+      "properties": { "name": "第1ゴルジュ", "name_en": "1st Gorge", "type": "gorge", "area": "takigawa", "rope": "recommended", "rope_note": "右岸へつり（ハーケンあり）、左岸に渡って滝を越える。水量多い時・初心者はザイル必要。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.300000, 33.476000] },
+      "properties": { "name": "10m滝", "name_en": "10m Waterfall", "type": "waterfall", "area": "takigawa", "height": "10m", "rope": "required", "rope_note": "水流左側のルート。苔の垂壁を直登。ボルト2本、ハーケン1本。自信なければ車道で巻く。", "time_from_entry": "ゴルジュから30分" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.294000, 33.450300] },
+      "properties": { "name": "アゴ坂峠分岐", "name_en": "Agosaka Pass Junction", "type": "junction", "area": "takigawa", "description": "アゴ坂方面は何もない。本流は左へ。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.295000, 33.458000] },
+      "properties": { "name": "12mチムニー滝", "name_en": "12m Chimney Waterfall", "type": "waterfall", "area": "takigawa", "height": "12m", "rope": "recommended", "rope_note": "シャワークライムで抜ける。ザイルを出すか微妙。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.305863, 33.463537] },
+      "properties": { "name": "金山山頂", "name_en": "Mt. Kanayama Summit", "type": "summit", "area": "takigawa", "description": "標高967m" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.323850, 33.476650] },
+      "properties": { "name": "駐車場", "name_en": "Parking", "type": "parking", "area": "bouzugawa", "description": "坊主川橋手前2台、橋300m先に数台" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.323200, 33.476200] },
+      "properties": { "name": "金山登山道入口", "name_en": "Kanayama Trail Entry", "type": "entry", "area": "bouzugawa" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.322077, 33.474015] },
+      "properties": { "name": "坊主ヶ滝", "name_en": "Bouzuga Falls", "type": "waterfall", "area": "bouzugawa", "height": "15m", "rope": "required", "rope_note": "水流右側の凹角。ボルト2、ハーケン2。宗教施設あり。普通は右の踏み跡で巻く。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.321450, 33.473150] },
+      "properties": { "name": "2条10m2段滝", "name_en": "10m 2-tier Waterfall", "type": "waterfall", "area": "bouzugawa", "height": "10m", "rope": "recommended", "rope_note": "1段目中央部の岩稜を登る。結構悪い。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.320400, 33.471800] },
+      "properties": { "name": "三の沢出合い", "name_en": "Sanno-sawa Junction", "type": "junction", "area": "bouzugawa", "description": "三の沢の入口。堰堤の下で左から合流。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.320100, 33.471400] },
+      "properties": { "name": "堰堤", "name_en": "Dam", "type": "dam", "area": "bouzugawa", "description": "核心部はここまで。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.318200, 33.469500] },
+      "properties": { "name": "10m斜瀑・滑り台", "name_en": "10m Waterfall (Slide)", "type": "waterfall", "area": "bouzugawa", "height": "10m", "rope": "recommended", "rope_note": "水流左に沿って登る。スリップすると滝壺まで。右岸にフィックスあり。", "description": "滑り台と呼ばれる名物斜瀑" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.319300, 33.470500] },
+      "properties": { "name": "8m斜瀑", "name_en": "8m Waterfall", "type": "waterfall", "area": "bouzugawa", "height": "8m", "rope": "required", "rope_note": "水流左側の垂壁部分。残置シュリンゲあり（古い）。ボルト2本設置済み。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.318900, 33.470100] },
+      "properties": { "name": "6m滝", "name_en": "6m Waterfall", "type": "waterfall", "area": "bouzugawa", "height": "6m", "rope": "recommended", "rope_note": "水量多い時はザイルが欲しい" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.316800, 33.468200] },
+      "properties": { "name": "一の沢出合い", "name_en": "Ichino-sawa Junction", "type": "junction", "area": "bouzugawa", "description": "坊主川橋を渡った所から右のコンクリート車道。40mで左からの小沢。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.315200, 33.466800] },
+      "properties": { "name": "二俣", "name_en": "Bifurcation", "type": "junction", "area": "bouzugawa", "description": "左俣と右俣に分かれる。ここから登山道に出て下山も多い。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.318400, 33.469700] },
+      "properties": { "name": "二の沢出合い", "name_en": "Nino-sawa Junction", "type": "junction", "area": "bouzugawa", "description": "滑り台の上で合流。水流少なく分かりにくい。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.325133, 33.480072] },
+      "properties": { "name": "わかば苑", "name_en": "Wakaba-en", "type": "parking", "area": "bouzugawa", "description": "アプローチのランドマーク" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.287500, 33.492000] },
+      "properties": { "name": "駐車場", "name_en": "Parking", "type": "parking", "area": "nogouchi", "description": "約10台、公衆トイレ併設" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.290800, 33.493600] },
+      "properties": { "name": "遊歩道入口", "name_en": "Trail Entrance", "type": "entry", "area": "nogouchi", "description": "自然遊歩道スタート" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.285800, 33.490800] },
+      "properties": { "name": "入渓点", "name_en": "Entry Point", "type": "entry", "area": "nogouchi", "description": "遊歩道終点、風涼峡・矢淵滝付近から沢床へ" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.283800, 33.489200] },
+      "properties": { "name": "6m斜瀑", "name_en": "6m Waterfall", "type": "waterfall", "area": "nogouchi", "height": "6m", "rope": "none", "description": "傾斜緩やかでホールド多い。シャワークライム可能。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.282500, 33.488400] },
+      "properties": { "name": "ゴルジュ", "name_en": "Gorge", "type": "gorge", "area": "nogouchi", "rope": "recommended", "rope_note": "深い釜あり、泳ぎやへつりで通過", "description": "両岸が切り立ったゴルジュ帯" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.281200, 33.487800] },
+      "properties": { "name": "15m滝", "name_en": "15m Waterfall", "type": "waterfall", "area": "nogouchi", "height": "15m", "rope": "required", "rope_note": "直登は困難。左岸から高巻く。", "description": "野河内渓谷の核心部" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.276200, 33.484800] },
+      "properties": { "name": "林道合流点", "name_en": "Forest Road Junction", "type": "junction", "area": "nogouchi", "description": "左岸斜面を登って野河内林道へ脱出" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.263889, 33.483500] },
+      "properties": { "name": "水無登山口", "name_en": "Mizunashi Trailhead", "type": "entry", "area": "nogouchi", "description": "井原山西麓の登山口。15〜20台駐車、トイレあり。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [130.249608, 33.470363] },
+      "properties": { "name": "井原山山頂", "name_en": "Mt. Iharayama Summit", "type": "summit", "area": "nogouchi", "description": "標高982m。脊振山系主要峰。" }
+    }
+  ]
+}
