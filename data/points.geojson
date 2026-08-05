@@ -189,237 +189,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          130.32385,
-          33.47665
-        ]
-      },
-      "properties": {
-        "name": "\u99d0\u8eca\u5834",
-        "name_en": "Parking",
-        "type": "parking",
-        "area": "bouzugawa",
-        "description": "\u574a\u4e3b\u5ddd\u6a4b\u624b\u524d2\u53f0\u3001\u6a4b300m\u5148\u306b\u6570\u53f0"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.3233167,
-          33.475703
-        ]
-      },
-      "properties": {
-        "name": "\u91d1\u5c71\u767b\u5c71\u9053\u5165\u53e3",
-        "name_en": "Kanayama Trail Entry",
-        "type": "entry",
-        "area": "bouzugawa"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.3220960149664,
-          33.47400463627249
-        ]
-      },
-      "properties": {
-        "name": "\u574a\u4e3b\u30f6\u6edd",
-        "name_en": "Bouzuga Falls",
-        "type": "waterfall",
-        "area": "bouzugawa",
-        "height": "15m",
-        "rope": "required",
-        "rope_note": "\u6c34\u6d41\u53f3\u5074\u306e\u51f9\u89d2\u3002\u30dc\u30eb\u30c82\u3001\u30cf\u30fc\u30b1\u30f32\u3002\u5b97\u6559\u65bd\u8a2d\u3042\u308a\u3002\u666e\u901a\u306f\u53f3\u306e\u8e0f\u307f\u8de1\u3067\u5dfb\u304f\u3002"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.321397710387,
-          33.4731197364911
-        ]
-      },
-      "properties": {
-        "name": "2\u676110m2\u6bb5\u6edd",
-        "name_en": "10m 2-tier Waterfall",
-        "type": "waterfall",
-        "area": "bouzugawa",
-        "height": "10m",
-        "rope": "recommended",
-        "rope_note": "1\u6bb5\u76ee\u4e2d\u592e\u90e8\u306e\u5ca9\u7a1c\u3092\u767b\u308b\u3002\u7d50\u69cb\u60aa\u3044\u3002"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.3203104,
-          33.4720164
-        ]
-      },
-      "properties": {
-        "name": "\u4e09\u306e\u6ca2\u51fa\u5408\u3044",
-        "name_en": "Sanno-sawa Junction",
-        "type": "junction",
-        "area": "bouzugawa",
-        "description": "\u4e09\u306e\u6ca2\u306e\u5165\u53e3\u3002\u5830\u5824\u306e\u4e0b\u3067\u5de6\u304b\u3089\u5408\u6d41\u3002"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.3194117,
-          33.4714984
-        ]
-      },
-      "properties": {
-        "name": "\u5830\u5824",
-        "name_en": "Dam",
-        "type": "dam",
-        "area": "bouzugawa",
-        "description": "\u6838\u5fc3\u90e8\u306f\u3053\u3053\u307e\u3067\u3002"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.31818080441073,
-          33.46949975476018
-        ]
-      },
-      "properties": {
-        "name": "10m\u659c\u7011\u30fb\u6ed1\u308a\u53f0",
-        "name_en": "10m Waterfall (Slide)",
-        "type": "waterfall",
-        "area": "bouzugawa",
-        "height": "10m",
-        "rope": "recommended",
-        "rope_note": "\u6c34\u6d41\u5de6\u306b\u6cbf\u3063\u3066\u767b\u308b\u3002\u30b9\u30ea\u30c3\u30d7\u3059\u308b\u3068\u6edd\u58fa\u307e\u3067\u3002\u53f3\u5cb8\u306b\u30d5\u30a3\u30c3\u30af\u30b9\u3042\u308a\u3002",
-        "description": "\u6ed1\u308a\u53f0\u3068\u547c\u3070\u308c\u308b\u540d\u7269\u659c\u7011"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.3190216,
-          33.4711833
-        ]
-      },
-      "properties": {
-        "name": "8m\u659c\u7011",
-        "name_en": "8m Waterfall",
-        "type": "waterfall",
-        "area": "bouzugawa",
-        "height": "8m",
-        "rope": "required",
-        "rope_note": "\u6c34\u6d41\u5de6\u5074\u306e\u5782\u58c1\u90e8\u5206\u3002\u6b8b\u7f6e\u30b7\u30e5\u30ea\u30f3\u30b2\u3042\u308a\uff08\u53e4\u3044\uff09\u3002\u30dc\u30eb\u30c82\u672c\u8a2d\u7f6e\u6e08\u307f\u3002"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.3180699,
-          33.4703178
-        ]
-      },
-      "properties": {
-        "name": "6m\u6edd",
-        "name_en": "6m Waterfall",
-        "type": "waterfall",
-        "area": "bouzugawa",
-        "height": "6m",
-        "rope": "recommended",
-        "rope_note": "\u6c34\u91cf\u591a\u3044\u6642\u306f\u30b6\u30a4\u30eb\u304c\u6b32\u3057\u3044"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.3169038,
-          33.4681696
-        ]
-      },
-      "properties": {
-        "name": "\u4e00\u306e\u6ca2\u51fa\u5408\u3044",
-        "name_en": "Ichino-sawa Junction",
-        "type": "junction",
-        "area": "bouzugawa",
-        "description": "\u574a\u4e3b\u5ddd\u6a4b\u3092\u6e21\u3063\u305f\u6240\u304b\u3089\u53f3\u306e\u30b3\u30f3\u30af\u30ea\u30fc\u30c8\u8eca\u9053\u300240m\u3067\u5de6\u304b\u3089\u306e\u5c0f\u6ca2\u3002"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.3152,
-          33.4668
-        ]
-      },
-      "properties": {
-        "name": "\u4e8c\u4fe3",
-        "name_en": "Bifurcation",
-        "type": "junction",
-        "area": "bouzugawa",
-        "description": "\u5de6\u4fe3\u3068\u53f3\u4fe3\u306b\u5206\u304b\u308c\u308b\u3002\u3053\u3053\u304b\u3089\u767b\u5c71\u9053\u306b\u51fa\u3066\u4e0b\u5c71\u3082\u591a\u3044\u3002"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.3181709,
-          33.4695641
-        ]
-      },
-      "properties": {
-        "name": "\u4e8c\u306e\u6ca2\u51fa\u5408\u3044",
-        "name_en": "Nino-sawa Junction",
-        "type": "junction",
-        "area": "bouzugawa",
-        "description": "\u6ed1\u308a\u53f0\u306e\u4e0a\u3067\u5408\u6d41\u3002\u6c34\u6d41\u5c11\u306a\u304f\u5206\u304b\u308a\u306b\u304f\u3044\u3002"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          130.325133,
-          33.480072
-        ]
-      },
-      "properties": {
-        "name": "\u308f\u304b\u3070\u82d1",
-        "name_en": "Wakaba-en",
-        "type": "parking",
-        "area": "bouzugawa",
-        "description": "\u30a2\u30d7\u30ed\u30fc\u30c1\u306e\u30e9\u30f3\u30c9\u30de\u30fc\u30af"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           130.2875,
           33.492
         ]
@@ -573,6 +342,368 @@
         "type": "summit",
         "area": "nogouchi",
         "description": "\u6a19\u9ad8982m\u3002\u810a\u632f\u5c71\u7cfb\u4e3b\u8981\u5cf0\u3002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3241827,
+          33.4761136
+        ]
+      },
+      "properties": {
+        "name": "\u99d0\u8eca\u5834",
+        "name_en": "Parking",
+        "type": "parking",
+        "area": "bouzugawa",
+        "description": "\u574a\u4e3b\u5ddd\u6a4b\u624b\u524d2\u53f0\u3001\u6a4b300m\u5148\u306b\u6570\u53f0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3239805,
+          33.4758393
+        ]
+      },
+      "properties": {
+        "name": "\u91d1\u5c71\u767b\u5c71\u9053\u5165\u53e3",
+        "name_en": "Kanayama Trail Entry",
+        "type": "entry",
+        "area": "bouzugawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3233167,
+          33.475703
+        ]
+      },
+      "properties": {
+        "name": "\u4e00\u306e\u6ca2\u51fa\u5408\u3044",
+        "name_en": "Ichino-sawa Junction",
+        "type": "junction",
+        "area": "bouzugawa",
+        "description": "\u574a\u4e3b\u5ddd\u6a4b\u3092\u6e21\u3063\u305f\u6240\u304b\u3089\u53f3\u306e\u30b3\u30f3\u30af\u30ea\u30fc\u30c8\u8eca\u9053\u300240m\u3067\u5de6\u304b\u3089\u306e\u5c0f\u6ca2\u3002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3221015,
+          33.4740147
+        ]
+      },
+      "properties": {
+        "name": "\u574a\u4e3b\u30f6\u6edd",
+        "name_en": "Bouzuga Falls",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "15m",
+        "rope": "required",
+        "rope_note": "\u6c34\u6d41\u53f3\u5074\u306e\u51f9\u89d2\u3002\u30dc\u30eb\u30c82\u3001\u30cf\u30fc\u30b1\u30f32\u3002\u5b97\u6559\u65bd\u8a2d\u3042\u308a\u3002\u666e\u901a\u306f\u53f3\u306e\u8e0f\u307f\u8de1\u3067\u5dfb\u304f\u3002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3215378,
+          33.4737132
+        ]
+      },
+      "properties": {
+        "name": "2\u676110m2\u6bb5\u6edd",
+        "name_en": "10m 2-tier Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "10m",
+        "rope": "recommended",
+        "rope_note": "1\u6bb5\u76ee\u4e2d\u592e\u90e8\u306e\u5ca9\u7a1c\u3092\u767b\u308b\u3002\u7d50\u69cb\u60aa\u3044\u3002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3213806,
+          33.4731493
+        ]
+      },
+      "properties": {
+        "name": "5m\u659c\u7011",
+        "name_en": "5m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "5m",
+        "rope": "none"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3216992,
+          33.4727387
+        ]
+      },
+      "properties": {
+        "name": "5m\u659c\u7011",
+        "name_en": "5m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "5m",
+        "rope": "none"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3206351,
+          33.4721339
+        ]
+      },
+      "properties": {
+        "name": "10m\u659c\u7011\u30fb\u6ed1\u308a\u53f0",
+        "name_en": "10m Waterfall (Slide)",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "10m",
+        "rope": "recommended",
+        "rope_note": "\u6c34\u6d41\u5de6\u306b\u6cbf\u3063\u3066\u767b\u308b\u3002\u30b9\u30ea\u30c3\u30d7\u3059\u308b\u3068\u6edd\u58fa\u307e\u3067\u3002\u53f3\u5cb8\u306b\u30d5\u30a3\u30c3\u30af\u30b9\u3042\u308a\u3002",
+        "description": "\u6ed1\u308a\u53f0\u3068\u547c\u3070\u308c\u308b\u540d\u7269\u659c\u7011"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3204227,
+          33.4720998
+        ]
+      },
+      "properties": {
+        "name": "\u4e8c\u306e\u6ca2\u51fa\u5408\u3044",
+        "name_en": "Nino-sawa Junction",
+        "type": "junction",
+        "area": "bouzugawa",
+        "description": "\u6ed1\u308a\u53f0\u306e\u4e0a\u3067\u5408\u6d41\u3002\u6c34\u6d41\u5c11\u306a\u304f\u5206\u304b\u308a\u306b\u304f\u3044\u3002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3200428,
+          33.4720811
+        ]
+      },
+      "properties": {
+        "name": "4m\u6edd",
+        "name_en": "4m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "4m",
+        "rope": "none"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3195608,
+          33.4717744
+        ]
+      },
+      "properties": {
+        "name": "6m\u6edd",
+        "name_en": "6m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "6m",
+        "rope": "recommended",
+        "rope_note": "\u6c34\u91cf\u591a\u3044\u6642\u306f\u30b6\u30a4\u30eb\u304c\u6b32\u3057\u3044"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3190216,
+          33.4711833
+        ]
+      },
+      "properties": {
+        "name": "8m\u659c\u7011",
+        "name_en": "8m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "8m",
+        "rope": "required",
+        "rope_note": "\u6c34\u6d41\u5de6\u5074\u306e\u5782\u58c1\u90e8\u5206\u3002\u6b8b\u7f6e\u30b7\u30e5\u30ea\u30f3\u30b2\u3042\u308a\uff08\u53e4\u3044\uff09\u3002\u30dc\u30eb\u30c82\u672c\u8a2d\u7f6e\u6e08\u307f\u3002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3185212,
+          33.4710827
+        ]
+      },
+      "properties": {
+        "name": "\u4e09\u306e\u6ca2\u51fa\u5408\u3044",
+        "name_en": "Sanno-sawa Junction",
+        "type": "junction",
+        "area": "bouzugawa",
+        "description": "\u4e09\u306e\u6ca2\u306e\u5165\u53e3\u3002\u5830\u5824\u306e\u4e0b\u3067\u5de6\u304b\u3089\u5408\u6d41\u3002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3180311,
+          33.4702326
+        ]
+      },
+      "properties": {
+        "name": "\u5830\u5824",
+        "name_en": "Dam",
+        "type": "dam",
+        "area": "bouzugawa",
+        "description": "\u6838\u5fc3\u90e8\u306f\u3053\u3053\u307e\u3067\u3002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3169038,
+          33.4681696
+        ]
+      },
+      "properties": {
+        "name": "\u4e8c\u4fe3",
+        "name_en": "Bifurcation",
+        "type": "junction",
+        "area": "bouzugawa",
+        "description": "\u5de6\u4fe3\u3068\u53f3\u4fe3\u306b\u5206\u304b\u308c\u308b\u3002\u3053\u3053\u304b\u3089\u767b\u5c71\u9053\u306b\u51fa\u3066\u4e0b\u5c71\u3082\u591a\u3044\u3002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.31691198000001,
+          33.46817232
+        ]
+      },
+      "properties": {
+        "name": "3m\u6edd",
+        "name_en": "3m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "3m",
+        "rope": "none",
+        "description": "\u4e09\u306e\u6ca2\u5165\u53e3\u306e\u5c0f\u6edd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.31692016,
+          33.46817504
+        ]
+      },
+      "properties": {
+        "name": "7m\u6edd",
+        "name_en": "7m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "7m",
+        "rope": "recommended"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.31692834,
+          33.46817776
+        ]
+      },
+      "properties": {
+        "name": "6m\u6edd",
+        "name_en": "6m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "6m",
+        "rope": "recommended",
+        "rope_note": "\u30dc\u30eb\u30c81\u672c"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.31693651999998,
+          33.46818048
+        ]
+      },
+      "properties": {
+        "name": "20m\u6edd",
+        "name_en": "20m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "20m",
+        "rope": "required",
+        "rope_note": "\u30b9\u30c6\u30f3\u30dc\u30eb\u30c84\u672c"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.316942655,
+          33.46818252
+        ]
+      },
+      "properties": {
+        "name": "25m\u6edd",
+        "name_en": "25m Waterfall",
+        "type": "waterfall",
+        "area": "bouzugawa",
+        "height": "25m",
+        "rope": "required",
+        "rope_note": "\u4e0b\u304b\u3089\u898b\u308b\u306810m\u7a0b\u5ea6\u306b\u898b\u3048\u308b\u3002\u30b9\u30c6\u30f3\u30dc\u30eb\u30c84\u672c"
       }
     }
   ]
