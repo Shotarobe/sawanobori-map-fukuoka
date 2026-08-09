@@ -57,6 +57,7 @@ const AREAS = {
     grade: 'A',
     duration: '5〜6時間',
     approach: '国道263号線を三瀬峠へ向かい、水源地前バス停の広場付近。滝川に掛かる橋の手前を左折、焼き肉屋を過ぎた先の広場（3台駐車可能）。',
+    dataNote: '地図線は入渓点〜10m滝付近の公開河川線です。10m滝より上流は位置を確認できないため表示していません。',
     yamap: 'https://yamap.com/activities?query=%E8%84%8A%E6%8C%AF+%E6%BB%9D%E5%B7%9D+%E6%B2%A2%E7%99%BB%E3%82%8A',
     yamareco: 'https://www.yamareco.com/modules/yamareco/search_record.php?request=1&subGenre=&dFrom=&dTo=&tFrom=&tTo=&areaGroupId=&areaId=&ptid=&uid=&word=%E8%84%8A%E6%8C%AF+%E6%BB%9D%E5%B7%9D+%E6%B2%A2',
   },
@@ -66,21 +67,23 @@ const AREAS = {
     description: '滝川と並び称される沢。岩盤が露出した美しい沢筋。坊主ヶ滝（15m）から連続する滝群が圧巻。一の沢・二の沢・三の沢の支流も滝の宝庫。坊主ヶ滝を登り三の沢へ繋ぐと脊振山塊で最も充実した滝登攀。',
     center: [33.472, 130.320],
     zoom: 15,
-    grade: 'mixed',
+    grade: 'A',
     duration: '4〜5時間',
     approach: '国道263号線から多々良瀬バス停で左折。わかば苑を通り過ぎ、林道早良線経由で坊主川橋へ。橋手前に2台、300m先に数台の駐車スペース。',
+    dataNote: '地図線は坊主川橋付近〜二俣の公開河川線です。一・二・三の沢は従来データが本流の複製だったため、座標確認まで非表示にしています。',
     yamap: 'https://yamap.com/activities?query=%E8%84%8A%E6%8C%AF+%E9%87%91%E5%B1%B1%E6%B2%A2+%E5%9D%8A%E4%B8%BB+%E6%B2%A2',
     yamareco: 'https://www.yamareco.com/modules/yamareco/search_record.php?request=1&subGenre=&dFrom=&dTo=&tFrom=&tTo=&areaGroupId=&areaId=&ptid=&uid=&word=%E8%84%8A%E6%8C%AF+%E9%87%91%E5%B1%B1%E6%B2%A2+%E5%9D%8A%E4%B8%BB',
   },
   nogouchi: {
     name: '野河内渓谷',
     nameEn: 'Nogouchi Keikoku',
-    description: '初心者〜中級者向けの沢登りスポット。ゴルジュ、滝、ナメがコンパクトにまとまる。遊歩道から入渓でき、林道へのエスケープも容易。夏場は水遊び客も多い。井原山方面への縦走にも接続。',
+    description: '渓谷沿いに遊歩道がある沢筋。過去の災害や林道規制の影響を受けるため、現地の通行情報と掲示を必ず確認してください。沢登りの難易度は水量や崩落で変化します。',
     center: [33.489, 130.283],
     zoom: 15,
     grade: 'B',
     duration: '3〜4時間',
     approach: '国道263号線沿い、野河内渓谷入口の無料駐車場（約10台、トイレ併設）。遊歩道を約700m歩いた先で入渓。',
+    dataNote: '地図線は公開河川線で、遡行GPS軌跡ではありません。既存の滝・林道合流点は河川線と最大約450mずれていたため、位置確認まで非表示にしています。',
     yamap: 'https://yamap.com/activities?query=%E9%87%8E%E6%B2%B3%E5%86%85%E6%B8%93%E8%B0%B7+%E6%B2%A2%E7%99%BB%E3%82%8A',
     yamareco: 'https://www.yamareco.com/modules/yamareco/search_record.php?request=1&subGenre=&dFrom=&dTo=&tFrom=&tTo=&areaGroupId=&areaId=&ptid=&uid=&word=%E9%87%8E%E6%B2%B3%E5%86%85%E6%B8%93%E8%B0%B7+%E6%B2%A2',
   },
@@ -160,6 +163,9 @@ function initMap() {
   });
 
   topoLayer.addTo(state.map);
+  state.map.attributionControl.addAttribution(
+    '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>'
+  );
 
   // Layer control
   const baseLayers = {};
@@ -256,6 +262,10 @@ async function loadData() {
       fetch('data/trails.geojson'),
     ]);
 
+    for (const response of [routesRes, pointsRes, trailsRes]) {
+      if (!response.ok) throw new Error(`${response.url}: HTTP ${response.status}`);
+    }
+
     state.data.routes = await routesRes.json();
     state.data.points = await pointsRes.json();
     state.data.trails = await trailsRes.json();
@@ -299,7 +309,8 @@ function renderData() {
         });
 
         // Tooltip on hover
-        lyr.bindTooltip(feat.properties.name, {
+        const statusLabel = feat.properties.field_verified ? '現地確認済み' : '公開河川線・現地未確認';
+        lyr.bindTooltip(`${feat.properties.name}<br><span class="route-tooltip-status">${statusLabel}</span>`, {
           sticky: true,
           className: 'route-tooltip',
           direction: 'top',
@@ -318,6 +329,7 @@ function renderData() {
   // Render points
   state.data.points.features.forEach(feature => {
     const props = feature.properties;
+    if (props.coordinate_status === 'unverified') return;
     const area = props.area;
     const type = props.type;
     const coords = feature.geometry.coordinates;
@@ -425,8 +437,10 @@ function createPopupContent(props) {
     html += `<div class="popup-rope-warning" style="opacity: 0.8;">
       🔶 ロープ推奨 ${props.rope_note ? '— ' + props.rope_note : ''}
     </div>`;
-  } else if (type === 'waterfall' || type === 'gorge') {
-    html += `<div class="popup-rope-safe">✅ ロープ不要</div>`;
+  }
+
+  if (props.coordinate_status !== 'verified') {
+    html += `<div class="popup-coordinate-note">📍 座標は概略です。現地では地形・標識を優先してください。</div>`;
   }
 
   html += `</div>`;
@@ -517,6 +531,16 @@ function showAreaDetail(areaKey) {
     </div>
   </div>`;
 
+  const routeFeature = state.data.routes?.features.find(
+    feature => feature.properties.area === areaKey
+  );
+  const sourceDate = routeFeature?.properties.source_date?.slice(0, 10) || '不明';
+  html += `<div class="data-quality-note">
+    <strong>線の精度について</strong>
+    <p>${area.dataNote}</p>
+    <p class="data-quality-source">© OpenStreetMap contributors / ODbL 1.0 · 取得基準日 ${sourceDate} · 現地未確認</p>
+  </div>`;
+
   // Approach info
   html += `<div class="detail-overview">
     <p><strong>🚗 アプローチ</strong><br>${area.approach}</p>
@@ -525,7 +549,7 @@ function showAreaDetail(areaKey) {
   // List waypoints from data
   if (state.data.points) {
     const areaPoints = state.data.points.features.filter(
-      f => f.properties.area === areaKey
+      f => f.properties.area === areaKey && f.properties.coordinate_status !== 'unverified'
     );
 
     if (areaPoints.length > 0) {
@@ -538,7 +562,7 @@ function showAreaDetail(areaKey) {
 
         html += `<div class="detail-step" data-lat="${pt.geometry.coordinates[1]}" data-lng="${pt.geometry.coordinates[0]}">
           <div class="detail-step-name">${icon} ${props.name}${props.height ? ' (' + props.height + ')' : ''}</div>
-          <div class="detail-step-info">${getTypeLabel(props.type)}${ropeInfo}${props.time_from_entry ? ' · ' + props.time_from_entry : ''}</div>
+          <div class="detail-step-info">${getTypeLabel(props.type)}${ropeInfo}${props.time_from_entry ? ' · ' + props.time_from_entry : ''} · 概略位置</div>
         </div>`;
       });
       html += `</div>`;
@@ -691,6 +715,11 @@ function updateLayerVisibility() {
     }
     .route-tooltip::before {
       border-top-color: rgba(15, 20, 25, 0.9) !important;
+    }
+    .route-tooltip-status {
+      color: #fbbf24;
+      font-size: 10px;
+      font-weight: 400;
     }
     .custom-marker-wrapper {
       background: transparent !important;

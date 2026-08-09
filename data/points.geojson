@@ -143,6 +143,7 @@
       "properties": {
         "name": "\u30a2\u30b4\u5742\u5ce0\u5206\u5c90",
         "name_en": "Agosaka Pass Junction",
+        "coordinate_status": "unverified",
         "type": "junction",
         "area": "takigawa",
         "description": "\u30a2\u30b4\u5742\u65b9\u9762\u306f\u4f55\u3082\u306a\u3044\u3002\u672c\u6d41\u306f\u5de6\u3078\u3002"
@@ -160,6 +161,7 @@
       "properties": {
         "name": "12m\u30c1\u30e0\u30cb\u30fc\u6edd",
         "name_en": "12m Chimney Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "takigawa",
         "height": "12m",
@@ -179,6 +181,7 @@
       "properties": {
         "name": "\u91d1\u5c71\u5c71\u9802",
         "name_en": "Mt. Kanayama Summit",
+        "coordinate_status": "unverified",
         "type": "summit",
         "area": "takigawa",
         "description": "\u6a19\u9ad8967m"
@@ -247,6 +250,7 @@
       "properties": {
         "name": "6m\u659c\u7011",
         "name_en": "6m Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "nogouchi",
         "height": "6m",
@@ -266,6 +270,7 @@
       "properties": {
         "name": "\u30b4\u30eb\u30b8\u30e5",
         "name_en": "Gorge",
+        "coordinate_status": "unverified",
         "type": "gorge",
         "area": "nogouchi",
         "rope": "recommended",
@@ -285,6 +290,7 @@
       "properties": {
         "name": "15m\u6edd",
         "name_en": "15m Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "nogouchi",
         "height": "15m",
@@ -305,6 +311,7 @@
       "properties": {
         "name": "\u6797\u9053\u5408\u6d41\u70b9",
         "name_en": "Forest Road Junction",
+        "coordinate_status": "unverified",
         "type": "junction",
         "area": "nogouchi",
         "description": "\u5de6\u5cb8\u659c\u9762\u3092\u767b\u3063\u3066\u91ce\u6cb3\u5185\u6797\u9053\u3078\u8131\u51fa"
@@ -322,6 +329,7 @@
       "properties": {
         "name": "\u6c34\u7121\u767b\u5c71\u53e3",
         "name_en": "Mizunashi Trailhead",
+        "coordinate_status": "unverified",
         "type": "entry",
         "area": "nogouchi",
         "description": "\u4e95\u539f\u5c71\u897f\u9e93\u306e\u767b\u5c71\u53e3\u300215\u301c20\u53f0\u99d0\u8eca\u3001\u30c8\u30a4\u30ec\u3042\u308a\u3002"
@@ -339,6 +347,7 @@
       "properties": {
         "name": "\u4e95\u539f\u5c71\u5c71\u9802",
         "name_en": "Mt. Iharayama Summit",
+        "coordinate_status": "unverified",
         "type": "summit",
         "area": "nogouchi",
         "description": "\u6a19\u9ad8982m\u3002\u810a\u632f\u5c71\u7cfb\u4e3b\u8981\u5cf0\u3002"
@@ -624,6 +633,7 @@
       "properties": {
         "name": "3m\u6edd",
         "name_en": "3m Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "bouzugawa",
         "height": "3m",
@@ -643,6 +653,7 @@
       "properties": {
         "name": "7m\u6edd",
         "name_en": "7m Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "bouzugawa",
         "height": "7m",
@@ -661,6 +672,7 @@
       "properties": {
         "name": "6m\u6edd",
         "name_en": "6m Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "bouzugawa",
         "height": "6m",
@@ -680,6 +692,7 @@
       "properties": {
         "name": "20m\u6edd",
         "name_en": "20m Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "bouzugawa",
         "height": "20m",
@@ -699,6 +712,7 @@
       "properties": {
         "name": "25m\u6edd",
         "name_en": "25m Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "bouzugawa",
         "height": "25m",
@@ -718,6 +732,7 @@
       "properties": {
         "name": "6m\u6edd",
         "name_en": "6m Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "bouzugawa",
         "height": "6m",
@@ -737,6 +752,7 @@
       "properties": {
         "name": "8m\u30c1\u30e0\u30cb\u30fc\u72b6\u6edd",
         "name_en": "8m Chimney Waterfall",
+        "coordinate_status": "unverified",
         "type": "waterfall",
         "area": "bouzugawa",
         "height": "8m",
