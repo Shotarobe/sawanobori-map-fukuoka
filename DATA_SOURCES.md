@@ -2,6 +2,15 @@
 
 このサイトの線は、現地で記録したGPSトラックではありません。沢登りの可否や安全を保証するナビゲーションデータとして使用しないでください。
 
+## このアプリの出発点
+
+このアプリは、米澤氏が制作した「脊振山塊北面の沢」を、現在の地図UIで見やすく整理し直すことから始まりました。
+
+- 元資料・総合入口: https://quac.sakura.ne.jp/2-6.htlm/2-6-1.html
+- 製作: 米澤氏（元資料の記載に基づく）
+
+元資料に掲載された文章、写真、概念図、遡行図を転載・トレースするものではありません。ルート名、難易度、滝の並び、所要時間などの情報を照合材料として整理し、地図の線形には利用条件が明確な公開データを使用しています。
+
 ## ルート線
 
 `data/routes.geojson` は OpenStreetMap の公開河川線から、資料上の入渓点・分岐と対応が取れる区間だけを抽出した派生データです。
@@ -27,8 +36,9 @@
 
 ルート名、滝の並び、所要時間などの事実関係は、以下を照合材料にしています。写真・概念図・GPS軌跡の転載やトレースは行っていません。
 
-- 脊振山塊の沢筋「金山の沢筋概説」: https://quac.sakura.ne.jp/2-6.htlm/2-6-6.html
-- 福岡市「野河内渓谷」: https://www.city.fukuoka.lg.jp/sawaraku/sawaraku-tamatebako/kankou/nogouchikeikoku/nogouchi_index.html
+- 脊振山塊北面の沢（元資料・総合入口）: https://quac.sakura.ne.jp/2-6.htlm/2-6-1.html
+- 脊振山塊北面の沢「金山の沢筋概説」（滝川・坊主川の詳細）: https://quac.sakura.ne.jp/2-6.htlm/2-6-6.html
+- 福岡市「野河内渓谷」: https://www.city.fukuoka.lg.jp/sawaraku/sawaraku-tamatebako/kankou/nogouchikeikoku/nogouchikeikokutankentai/nogouchi_index.html
 - 福岡市「林道の通行規制について」: https://www.city.fukuoka.lg.jp/nosui/shinrin-rinsei/shisei/rindoutukoukisei.html
 
 ## 地図と地点
@@ -37,4 +47,3 @@
 - 滝、駐車場、分岐などの地点: 資料記載を基にした概略位置で、現地未確認
 
 公開河川線との対応が取れない地点は `coordinate_status: "unverified"` とし、サイト上では非表示にしています。表示される地点も実測点とは限らないため、現地の地形、標識、管理者の案内を優先してください。
-
