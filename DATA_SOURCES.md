@@ -30,6 +30,8 @@
 
 一の沢・二の沢・三の沢は、従来データが坊主川本流とほぼ同じ線を複製しており、支流位置を表していなかったため非表示にしました。利用条件が明確なGPS実測データを得られた場合に再追加します。
 
+`data/trails.geojson` は、リポジトリ直下で `python3 fetch_trails.py` を実行すると、OpenStreetMapのOverpass APIから取得した登山道・歩道で更新できます。
+
 `data/routes.geojson` と、OpenStreetMap由来の `data/trails.geojson` をデータとして再配布・改変する場合は、ODbL 1.0の条件に従ってください。
 
 ## 地名・遡行情報の照合
